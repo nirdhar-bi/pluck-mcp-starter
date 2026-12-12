@@ -1,0 +1,57 @@
+== Pluck MCP live call: audit_seo_geo_meta ==
+input: {"url":"https://plucklive.com"}
+{
+  "url": "https://plucklive.com/",
+  "seoGeoScore": 76,
+  "grade": "B",
+  "title": {
+    "text": "Pluck | TikTok Shop compliance and data APIs",
+    "length": 44,
+    "ok": true
+  },
+  "description": {
+    "text": "Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 & #2 generator, Chrome extension, and data APIs for weather, web search and App Store research.",
+    "length": 234,
+    "ok": false
+  },
+  "canonical": null,
+  "h1Count": 1,
+  "hasViewport": true,
+  "hasOpenGraph": true,
+  "hasTwitterCard": true,
+  "jsonLdTypes": [
+    "SoftwareApplication",
+    "Offer"
+  ],
+  "hasLlmsTxt": true,
+  "robotsTxtFound": true,
+  "aiCrawlersBlocked": [],
+  "fixes": [
+    "Set meta description to 90-170 chars (currently 234).",
+    "Add <link rel=\"canonical\"> to consolidate ranking signals."
+  ],
+  "latencyMs": 40,
+  "x402Endpoint": "https://plucklive.com/api/x402/seo-meta-audit"
+}
+
+== Pluck MCP live call: score_tiktok_hook ==
+input: {"hook":"Stop scrolling if your matcha tastes like grass water. This $34 tin changed my mornings in 3 days.","productTitle":"Uji Ceremonial Matcha Tin"}
+{
+  "score": 2.2,
+  "verdict": "strong",
+  "probabilities": {
+    "0": 0.01887717725505848,
+    "1": 0.1272416583694634,
+    "2": 0.48893514642132246,
+    "3": 0.3649460179541556
+  },
+  "engine": "gemini-decision-1",
+  "latencyMs": 147,
+  "x402Endpoint": "https://plucklive.com/api/x402/score-hook",
+  "x402Method": "POST",
+  "priceUsdc": "0.01",
+  "proPassUrl": "https://plucklive.com/api/billing/instant?plan=pass"
+}
+
+== Pluck MCP tools available (26) ==
+extract_url_markdown, detect_store_tech_stack, classify_buyer_intent, audit_seo_geo_meta, verify_email, inspect_domain_intel, inspect_github_repo, search_app_store, web_search, get_weather_forecast, extract_reddit_thread, extract_shopify_product, check_tiktok_compliance, score_tiktok_hook, generate_tiktok_script, generate_objection_replies, audit_product_url, ask_product_host, batch_verify_emails, batch_extract_urls, full_store_audit, tiktok_campaign_pack, enrich_company, batch_enrich_companies, scan_store_compliance, list_live_drops

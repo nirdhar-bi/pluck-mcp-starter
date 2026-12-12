@@ -1,0 +1,14 @@
+{
+  "name": "pluck-mcp-starter",
+  "version": "1.0.0",
+  "description": "Runnable starter kit for Pluck MCP + x402 ecommerce/TikTok Shop data tools",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.mjs",
+    "demo": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
